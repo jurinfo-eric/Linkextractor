@@ -8,6 +8,8 @@
 
 ## Download en veiligheidsinformatie
 
+[![Download voor Windows 64-bit](https://img.shields.io/badge/Download-Windows%2064--bit-blue?style=for-the-badge)](https://github.com/jurinfo-eric/Linkextractor/releases/download/v2.4.0/LinkExtractor.exe)
+
 > [!IMPORTANT]
 > **Plaats, installeer, verspreid of gebruik deze software niet binnen een beheerd netwerk zonder voorafgaande veiligheidscontrole en uitdrukkelijke toestemming van de netwerkbeheerder. Ook niet voor persoonlijk gebruik op een beheerde computer.** Een VirusTotal-scan vervangt die controle niet.
 
