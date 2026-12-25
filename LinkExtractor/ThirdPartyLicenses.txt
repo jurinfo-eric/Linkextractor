@@ -1,0 +1,1 @@
+Licentiegegevens worden gegenereerd door make_exe.bat.

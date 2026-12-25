@@ -1,0 +1,11 @@
+# Start hier — alleen privé voorbereiden
+
+1. Pak dit ZIP-bestand uit. Open GitHub Desktop, File > New repository, naam LinkExtractor. Kies een lokale map buiten synchronisatiediensten. Kopieer uitsluitend de INHOUD van repository naar de nieuwe repositorymap; niet de map release.
+2. Controleer GitHub Desktop File > Options > Git: gebruik de gewenste publieke naam en GitHub no-reply e-mail. Controleer ook profiel en commitgegevens.
+3. Controleer Changes, commit met Initial private preparation. Publish repository met Keep this code private aangevinkt.
+4. STOP vóór openbare publicatie: verifieer VirusTotal-datum, totaal en detectie; laat het EXE onderzoeken, controleer digitale ondertekening, herkomst en overeenstemming broncode/binary. Controleer metadata, afhankelijkheden, kwetsbaarheden, volledige licenties en notices van de oorspronkelijke build. De huidige notices zijn onvolledig. Test compilatie en werking op Windows in een goedgekeurde omgeving. Controleer de freewarevoorwaarden en Engelse samenvatting juridisch. Activeer private vulnerability reporting indien beschikbaar. Werk alle documenten en release-assets bij.
+5. Pas na goedkeuring: GitHub repository Settings > General > Danger Zone > Change visibility. Maak een release via Releases > Draft a new release, tag v2.4.0, titel LinkExtractor v2.4.0. Kopieer RELEASE-NOTES.md naar de beschrijving (verwijder blokkade pas na afronding). Voeg de bestanden uit release toe, behalve RELEASE-NOTES.md zelf. Voeg de definitieve externe licentiebestanden toe. Controleer de hash opnieuw. Publiceer pas na uw expliciete akkoord.
+
+De EXE is bewust buiten de Git-repository gehouden: circa 178 MB, boven de normale GitHub Git-bestandslimiet van 100 MB. Gebruik Releases. Geen GitHub-acties uitgevoerd.
+
+Broncode: originele LinkExtractor en gedeelde Manual-resources behouden; LinkChecker en firewall-/build-batchbestanden niet opgenomen. Ingebouwde handleiding verwijst nog naar beide tools. Geen Windows-build of uitvoering gedaan. Eenvoudige tekstzoekactie vond geen C:\Users-paden of gangbare persoonlijke e-mailadressen in de onderzochte bronbestanden; geen volledige metadata- of securityaudit. Engelse disclaimer is een samenvatting, geen volledige vertaling. De licentie is een concept.
