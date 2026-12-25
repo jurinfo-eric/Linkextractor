@@ -1,12 +1,30 @@
-LinkExtractor — freewarelicentie / freeware license
+LinkExtractor v2.4.0 — Freeware License / Freewarelicentie
 Copyright © 2026 jurinfo-eric. Alle rechten voorbehouden / All rights reserved.
 
-Nederlands
-Gratis persoonlijk en professioneel gebruik, raadpleging van broncode en aanpassing voor eigen gebruik zijn toegestaan. Verspreiding van originele of gewijzigde versies, verkoop en verwijdering van auteursvermeldingen zijn niet toegestaan zonder voorafgaande schriftelijke toestemming, behoudens dwingend recht. Verwijs anderen naar de officiële GitHub-pagina.
-Plaats, installeer, verspreid of gebruik de software niet binnen een beheerd netwerk zonder voorafgaande veiligheidscontrole en uitdrukkelijke toestemming van de bevoegde netwerkbeheerder. Dit geldt ook voor persoonlijk gebruik op een beheerde computer. Schakel beveiligingssoftware niet uit; voer het programma bij twijfel niet uit.
-De software wordt aangeboden zoals zij is, zonder garanties voor zover wettelijk toegestaan. Zie DISCLAIMER.md. Dwingende wettelijke rechten en afzonderlijke licenties van externe componenten blijven onverlet.
+NEDERLANDS
 
-English
-Free personal and professional use, inspection of source and modification for own use are permitted. Redistribution of original or modified versions, sale and removal of copyright notices require prior written permission, except where mandatory law provides otherwise. Refer others to the official GitHub page.
-Do not store, install, distribute or run this software in a managed network without prior security assessment and explicit authorization from the responsible network administrator. This also applies to personal use on a managed computer. Do not disable security software; if in doubt, do not run the program.
-Provided as is without warranties to the extent permitted by law. See DISCLAIMER.md. Mandatory rights and separate third-party licenses remain unaffected. This is source-available freeware, not an open-source license.
+1. Reikwijdte. Deze licentie betreft uitsluitend het materiaal waarop jurinfo-eric rechten bezit. Externe componenten blijven onder hun eigen licenties vallen; deze voorwaarden beperken die rechten niet.
+
+2. Toestemming. U mag LinkExtractor kosteloos downloaden via de officiële publicatiekanalen, uitvoeren voor persoonlijk en professioneel gebruik, de beschikbaar gestelde broncode raadplegen, compileren en voor eigen gebruik aanpassen. U mag daarvoor de benodigde lokale reservekopieën maken.
+
+3. Verspreiding. Verkoop, wederpublicatie, distributie van oorspronkelijke of gewijzigde versies aan derden en verwijdering van auteurs- of licentievermeldingen zijn zonder voorafgaande schriftelijke toestemming niet toegestaan, behoudens dwingend recht en rechten onder externe licenties. Verwijs anderen naar de officiële GitHub-pagina. De uitoefening van normale GitHub-platformfuncties zoals het bekijken en forken van een openbare repository blijft onderworpen aan de toepasselijke GitHub-voorwaarden en verleent geen aanvullende algemene verspreidingslicentie buiten het platform.
+
+4. Verplichte netwerkcontrole. Het is uitdrukkelijk niet toegestaan de software op een beheerd netwerk, netwerkserver, gedeelde netwerkschijf of computer binnen een beheerde omgeving te plaatsen, op te slaan, te installeren, te verspreiden of uit te voeren zonder voorafgaande veiligheidscontrole en uitdrukkelijke toestemming van de bevoegde netwerkbeheerder, systeembeheerder of IT-verantwoordelijke. Dit geldt ook voor persoonlijk gebruik op een computer die deel uitmaakt van een beheerd netwerk. Leef interne IT-regels na; omzeil geen beveiligingsmaatregelen. Deze voorwaarde betreft beheerde omgevingen, niet louter een persoonlijke computer met internettoegang.
+
+5. Veiligheid en aansprakelijkheid. Beoordeel de veiligheid en geschiktheid voor gebruik, ook op een persoonlijke computer, en houd beveiligingsvoorzieningen actief. De software wordt aangeboden zoals zij is, behoudens dwingende wettelijke bepalingen. Zie DISCLAIMER.md voor de veiligheidswaarschuwingen en beperkingen. Niets sluit niet-uitsluitbare aansprakelijkheid of wettelijke rechten uit.
+
+6. Toepasselijk recht. Voor zover toegestaan geldt Belgisch recht, onverminderd dwingende wettelijke bescherming. Deze licentie is geen opensourcelicentie.
+
+ENGLISH
+
+1. Scope. These terms apply only to material in which jurinfo-eric holds rights. Third-party components remain subject to their own licenses; these terms do not restrict those rights.
+
+2. Permission. You may download LinkExtractor free of charge from the official publication channels, run it for personal and professional use, inspect the available source code, compile it and modify it for your own use. You may make the necessary local backup copies.
+
+3. Distribution. Sale, republication, redistribution of original or modified versions to third parties, and removal of copyright or license notices require prior written permission, except where mandatory law or third-party licenses provide otherwise. Refer others to the official GitHub page. Normal GitHub platform functions, such as viewing and forking a public repository, remain governed by applicable GitHub terms and do not grant an additional general redistribution license outside the platform.
+
+4. Mandatory network assessment. Do not store, install, distribute, deploy or run the software on a managed network, network server, shared network drive or computer in a managed environment without prior security assessment and explicit authorization from the responsible network administrator, system administrator or IT officer. This also applies to personal use on a computer within a managed network. Follow internal IT rules and do not bypass security measures. This condition concerns managed environments, not merely a personal computer with internet access.
+
+5. Safety and liability. Assess safety and suitability before use, including on a personal computer, and keep protections active. The software is provided as is, subject to mandatory law. See DISCLAIMER.en.md for warnings and limitations. Nothing excludes liability or statutory rights that cannot lawfully be excluded.
+
+6. Applicable law. Belgian law applies where permitted, without prejudice to mandatory legal protections. This is not an open-source license.
